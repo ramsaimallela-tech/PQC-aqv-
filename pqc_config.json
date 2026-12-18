@@ -1,0 +1,7 @@
+{
+  "active_kem": "ML-KEM-768",
+  "backup_kem": "ML-KEM-1024",
+  "active_sig": "ML-DSA-65",
+  "backup_sig": "ML-DSA-87",
+  "hybrid_mode": true
+}
